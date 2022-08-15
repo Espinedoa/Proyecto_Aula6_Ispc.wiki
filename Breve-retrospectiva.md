@@ -4,7 +4,7 @@ Desde mi punto de vista una de las actividades mas difíciles en un proyecto es 
 
 ***
 
-Lo **importante** es siempre tener presente que un **equipo** es la integración de ideas, capacidades y formación, que lleva a potenciar al máximo las habilidades individuales. Pero unificar esta concepto lleva tiempo de organización con lo cual siempre debemos buscar ese anhelo, que es la única que nos va a llevar a concretar grandes proyectos a futuro.> 
+Lo **importante** es siempre tener presente que un **equipo** es la integración de ideas, capacidades y formación, que lleva a potenciar al máximo las habilidades individuales. Pero unificar esta concepto lleva tiempo de organización, con lo cual siempre debemos enfocarnos en ese objetivo que es la que nos va a permitir concretar grandes proyectos a futuro.> 
 
 "El talento gana partidos, pero el trabajo en equipo y la inteligencia ganan campeonatos"> 
 
